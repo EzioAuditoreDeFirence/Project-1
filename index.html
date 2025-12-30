@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home/X</title>
+    <link rel="shortcut icon" href="https://abs.twimg.com/favicons/twitter-pip.3.ico">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+    <link rel="stylesheet" href="./css/output.css">
+</head>
+
+<body class="bg-black text-white">
+    <div class="flex md:container mx-auto my-4">
+        <div class="first w-16 md:w-[70%] ">
+            <div class="sidebar flex md:items-end flex-col sticky top-0">
+                <div class="logo invert my-4 self-start mx-2 md:px-16 ">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"
+                        class="m-auto w-8 r-4qtqp9 r-yyyyoo r-dnmrzs r-bnwqim r-lrvibr r-m6rgpd r-lrsllp r-1nao33i r-16y2uox r-8kz0gk">
+                        <g>
+                            <path
+                                d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+                            </path>
+                        </g>
+                    </svg>
+                </div>
+                <ul class="flex flex-col text-xl space-y-3 md:px-11 w-full ">
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full font-bold">
+                        <span class="text-3xl material-symbols-outlined"> home </span> <span
+                            class="hidden md:block">Home</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full pt-0">
+                        <span class="material-symbols-outlined text-3xl">
+                            search</span><span class="hidden md:block">Explore</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full pt-0">
+                        <span class="material-symbols-outlined text-3xl">
+                            Notifications</span><span class="hidden md:block">Notifications</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full pt-0">
+                        <span class="material-symbols-outlined text-3xl">
+                            person_add</span><span class="hidden md:block">Follow</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full pt-0">
+                        <span class="material-symbols-outlined text-3xl">
+                            mail</span><span class="hidden md:block">Chat</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full pt-0">
+                        <svg viewBox="0 0 33 32" aria-hidden="true" class="w-8 md:w-8 shrink-0 invert">
+                            <g>
+                                <path
+                                    d="M12.745 20.54l10.97-8.19c.539-.4 1.307-.244 1.564.38 1.349 3.288.746 7.241-1.938 9.955-2.683 2.714-6.417 3.31-9.83 1.954l-3.728 1.745c5.347 3.697 11.84 2.782 15.898-1.324 3.219-3.255 4.216-7.692 3.284-11.693l.008.009c-1.351-5.878.332-8.227 3.782-13.031L33 0l-4.54 4.59v-.014L12.743 20.544m-2.263 1.987c-3.837-3.707-3.175-9.446.1-12.755 2.42-2.449 6.388-3.448 9.852-1.979l3.72-1.737c-.67-.49-1.53-1.017-2.515-1.387-4.455-1.854-9.789-.931-13.41 2.728-3.483 3.523-4.579 8.94-2.697 13.561 1.405 3.454-.899 5.898-3.22 8.364C1.49 30.2.666 31.074 0 32l10.478-9.466">
+                                </path>
+                            </g>
+                        </svg><span class="hidden md:block">Grok</span>
+                    </li>
+
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full pt-0">
+                        <span class="material-symbols-outlined text-3xl">
+                            group</span><span class="hidden md:block">Communities</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full pt-0">
+                        <svg viewBox="0 0 24 24" aria-hidden="true" class="w-8 invert md:w-8 shrink-0 ">
+                            <g>
+                                <path
+                                    d="M21.742 21.75l-7.563-11.179 7.056-8.321h-2.456l-5.691 6.714-4.54-6.714H2.359l7.29 10.776L2.25 21.75h2.456l6.035-7.118 4.818 7.118h6.191-.008zM7.739 3.818L18.81 20.182h-2.447L5.29 3.818h2.447z">
+                                </path>
+                            </g>
+                        </svg><span class="hidden md:block">Premium</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full pt-0">
+                        <span class="material-symbols-outlined text-3xl">
+                            person</span><span class="hidden md:block">Profile</span>
+                    </li>
+                    <li
+                        class="flex md:justify-start items-center gap-3 justify-center  mr-4 md:w-fit  hover:bg-gray-900 hover:cursor-pointer px-5 py-3 hover:rounded-full pt-0">
+                        <span class="material-symbols-outlined text-3xl">
+                            add</span><span class="hidden md:block">More</span>
+                    </li>
+                    <li>
+                        <div class="button w-full text-center my-4">
+                            <button
+                                class="bg-[#EFF3F4] text-black text-xl hidden md:block rounded-full py-3 px-24 font-semibold">Post</button>
+                            <button
+                                class="md:hidden bg-[#EFF3F4] text-black text-xl rounded-full py-2 px-3 font-semibold">
+                                <span class="material-symbols-outlined text-3xl">
+                                    edit</span>
+                            </button>
+
+                        </div>
+                    </li>
+                    <div class="md:flex items-center justify-between rounded-full hover:bg-[#2b2e31] hidden">
+                        <div class="flex items-center">
+                            <div class="img m-2 ">
+                                <img class="rounded-full h-12 w-12"
+                                    src="https://pbs.twimg.com/profile_images/2002148157392879616/IpfijBH6_bigger.jpg"
+                                    alt="">
+                            </div>
+                            <div class="pcontaint text-base">
+                                <div class="flex items-center gap-1">
+                                    <span class="font-bold hover:cursor-pointer text-white">
+                                        LgDev
+                                    </span>
+
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                        class="w-5 h-5 fill-[#1d9bf0]">
+                                        <path
+                                            d="M22.5 12l-2.1-2.4.3-3.1-3.1-.7-1.6-2.7L12 4.2 8 3.1 6.4 5.8l-3.1.7.3 3.1L1.5 12l2.1 2.4-.3 3.1 3.1.7 1.6 2.7L12 19.8l4 1.1 1.6-2.7 3.1-.7-.3-3.1L22.5 12z" />
+                                        <path d="M10.6 14.6l-2.2-2.2 1.1-1.1 1.1 1.1 3.8-3.8 1.1 1.1-4.9 4.9z"
+                                            fill="white" />
+                                    </svg>
+
+                                </div>
+                                <span class="text-gray-400">@LgDev10</span>
+                            </div>
+                        </div>
+                        <div class="w-9 h-9 flex items-center justify-center rounded-full
+                       text-gray-400
+                       transition-colors duration-200 m-3">
+                            <span class="material-symbols-outlined text-[20px] leading-none">
+                                more_horiz
+                            </span>
+                        </div>
+                    </div>
+                </ul>
+
+            </div>
+        </div>
+        <div class="second  w-full border-[1px] border-x-gray-700 border-y-black">
+            <div class="top flex p-3 sticky top-0 bg-black backdrop-blur-3xl opacity-80">
+                <div class="absolute w-16 h-1 rounded-full bg-blue-500 bottom-0 left-[18.6%] z-10"></div>
+                <div class="left bg-red-3001 w-1/2 flex justify-center font-bold text-lg">For You</div>
+                <div class="right bg-green-3001 w-1/2 flex justify-center font-bold text-lg">Following</div>
+                <div class="settings mx-2"><span class="material-symbols-outlined">
+                        settings
+                    </span></div>
+            </div>
+            <div class="h-[1px] w-full bg-gray-700 "></div>
+            <div class="whatishapp flex gap-4 my-3">
+                <div class="img m-2">
+                    <img class="rounded-full"
+                        src="https://pbs.twimg.com/profile_images/2002148157392879616/IpfijBH6_bigger.jpg" alt="">
+                </div>
+                <div class="w-full">
+                    <input type="text" class="w-full bg-black text-white h-7 outline-none my-2 text-xl"
+                        placeholder="What is happening?!">
+                    <div class="text-blue-400 flex items-center gap-3 w-full my-4">
+                        <span class="material-symbols-outlined">
+                            globe_asia
+                        </span>
+                        <span>Everyone can reply</span>
+                    </div>
+                    <div class="w-[90%] h-[0.2px] bg-gray-400 my-3"></div>
+                    <div class="flex justify-between">
+
+                        <div class="blueicons flex gap-2 text-blue-400 items-center">
+                            <span class="material-symbols-outlined cursor-pointer">
+                                image
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                gif
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                ballot
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                sentiment_satisfied
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                calendar_month
+                            </span>
+                            <span class="material-symbols-outlined cursor-pointer">
+                                pin_drop
+                            </span>
+                        </div>
+                        <div class="mx-4">
+                            <button
+                                class="bg-[#eff3f4] text-black text-sm hidden md:block rounded-full py-2 px-5 font-bold"
+                                fdprocessedid="4spk7">Post</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="h-[1px] w-full bg-gray-700 "></div>
+            <div class="posts">
+                <div class="post">
+                    <div class="flex">
+                        <div class="image m-4">
+                            <img alt="" draggable="true"
+                                src="https://pbs.twimg.com/profile_images/931156393108885504/EqEMtLhM_normal.jpg"
+                                class="w-16 rounded-full">
+                        </div>
+                        <div class="content my-3">
+                            <div class="flex items-center gap-1">
+                                <span class="font-bold hover:underline hover:cursor-pointer text-white">
+                                    Financial Times
+                                </span>
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    class="w-5 h-5 fill-[#1d9bf0]">
+                                    <path
+                                        d="M22.5 12l-2.1-2.4.3-3.1-3.1-.7-1.6-2.7L12 4.2 8 3.1 6.4 5.8l-3.1.7.3 3.1L1.5 12l2.1 2.4-.3 3.1 3.1.7 1.6 2.7L12 19.8l4 1.1 1.6-2.7 3.1-.7-.3-3.1L22.5 12z" />
+                                    <path d="M10.6 14.6l-2.2-2.2 1.1-1.1 1.1 1.1 3.8-3.8 1.1 1.1-4.9 4.9z"
+                                        fill="white" />
+                                </svg>
+
+                                <span class="text-gray-400 px-1">@FT · 15h</span>
+                            </div>
+
+                            <div>Trump fails to put Epstein behind him with partial release of files</div>
+                            <div class="postimg m-4 ml-0 mt-2.5">
+                                <img alt="" draggable="true"
+                                    src="https://pbs.twimg.com/card_img/2002249925313384448/LObuC1qb?format=jpg&amp;name=small"
+                                    class="rounded-2xl">
+                            </div>
+                            <div class="icons flex m-3 justify-between ">
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                            chat_bubble
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-green-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-green-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-green-600">
+                                            repeat
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-red-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-red-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-red-600">
+                                            favorite
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                            bar_chart
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div class="flex">
+                                    <div
+                                        class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                        <div
+                                            class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                            <span
+                                                class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                                bookmark
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                        <div
+                                            class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                            <span
+                                                class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                                upload
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[1px] w-full bg-gray-700 "></div>
+                <div class="post">
+                    <div class="flex">
+                        <div class="image m-4">
+                            <img alt="" draggable="true"
+                                src="https://pbs.twimg.com/profile_images/1711185897415180288/lgwajQTW_normal.jpg"
+                                class="w-16 rounded-sm">
+                        </div>
+                        <div class="content my-3">
+                            <div class="flex items-center gap-1">
+                                <span class="font-bold hover:underline hover:cursor-pointer text-white">
+                                    Forbes
+                                </span>
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    class="w-5 h-5 fill-[#1d9bf0]">
+                                    <path
+                                        d="M22.5 12l-2.1-2.4.3-3.1-3.1-.7-1.6-2.7L12 4.2 8 3.1 6.4 5.8l-3.1.7.3 3.1L1.5 12l2.1 2.4-.3 3.1 3.1.7 1.6 2.7L12 19.8l4 1.1 1.6-2.7 3.1-.7-.3-3.1L22.5 12z" />
+                                    <path d="M10.6 14.6l-2.2-2.2 1.1-1.1 1.1 1.1 3.8-3.8 1.1 1.1-4.9 4.9z"
+                                        fill="white" />
+                                </svg>
+
+                                <span class="text-gray-400 px-1">@Forbes · Dec21</span>
+                            </div>
+
+                            <div>Indian Billionaire’s Son Reportedly Gifted This $1.2 Million Richard Mille Watch To
+                                Lionel Messi</div>
+                            <div class="postimg m-4 ml-0 mt-2.5">
+                                <img alt="" draggable="true"
+                                    src="https://pbs.twimg.com/media/G8pQw15XsAEWLPt?format=jpg&name=small"
+                                    class="rounded-2xl">
+                            </div>
+                            <div class="icons flex m-3 justify-between ">
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                            chat_bubble
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-green-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-green-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-green-600">
+                                            repeat
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-red-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-red-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-red-600">
+                                            favorite
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                            bar_chart
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div class="flex">
+                                    <div
+                                        class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                        <div
+                                            class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                            <span
+                                                class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                                bookmark
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                        <div
+                                            class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                            <span
+                                                class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                                upload
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[1px] w-full bg-gray-700 "></div>
+                <div class="post">
+                    <div class="flex">
+                        <div class="image m-4">
+                            <img alt="" draggable="true"
+                                src="https://pbs.twimg.com/profile_images/1928023569415462913/xhmbrtJ1_normal.jpg"
+                                class="w-16 rounded-sm">
+                        </div>
+                        <div class="content my-3">
+                            <div class="flex items-center gap-1">
+                                <span class="font-bold hover:underline hover:cursor-pointer text-white">
+                                    Financial Times
+                                </span>
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    class="w-5 h-5 fill-[#1d9bf0]">
+                                    <path
+                                        d="M22.5 12l-2.1-2.4.3-3.1-3.1-.7-1.6-2.7L12 4.2 8 3.1 6.4 5.8l-3.1.7.3 3.1L1.5 12l2.1 2.4-.3 3.1 3.1.7 1.6 2.7L12 19.8l4 1.1 1.6-2.7 3.1-.7-.3-3.1L22.5 12z" />
+                                    <path d="M10.6 14.6l-2.2-2.2 1.1-1.1 1.1 1.1 3.8-3.8 1.1 1.1-4.9 4.9z"
+                                        fill="white" />
+                                </svg>
+
+                                <span class="text-gray-400 px-1">@FT · 15h</span>
+                            </div>
+
+                            <div>Same sport. Very different money games.
+                                <div class="mt-4"></div>
+                                One built a billion-dollar brand empire.
+                                <div class="mt-0"></div>
+                                The other turned legacy, loyalty, and longevity into massive wealth.
+                                <div class="mt-4"></div>
+                                From net worth to endorsements to total earnings in 2025 — this isn’t about who’s
+                                better, it’s about how icons compound success
+                                <div class="text-[#1d9bf0] px-0 cursor-pointer">
+                                    Show More
+                                </div>
+                            </div>
+                            <div class="postimg m-4 ml-0 mt-2.5 mr-36">
+                                <img alt="" draggable="true"
+                                    src="https://pbs.twimg.com/media/G8wEjxkbIAEn_05?format=jpg&name=small"
+                                    class="rounded-2xl">
+                            </div>
+                            <div class="icons flex m-3 justify-between ">
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                            chat_bubble
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-green-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-green-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-green-600">
+                                            repeat
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-red-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-red-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-red-600">
+                                            favorite
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                            bar_chart
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div class="flex">
+                                    <div
+                                        class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                        <div
+                                            class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                            <span
+                                                class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                                bookmark
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                        <div
+                                            class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                            <span
+                                                class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                                upload
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[1px] w-full bg-gray-700 "></div>
+                <div class="post">
+                    <div class="flex">
+                        <div class="image m-4">
+                            <img alt="" draggable="true"
+                                src="https://pbs.twimg.com/profile_images/1928023569415462913/xhmbrtJ1_normal.jpg"
+                                class="w-16 rounded-sm">
+                        </div>
+                        <div class="content my-3">
+                            <div class="flex items-center gap-1">
+                                <span class="font-bold hover:underline hover:cursor-pointer text-white">
+                                    Financial Times
+                                </span>
+
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                    class="w-5 h-5 fill-[#1d9bf0]">
+                                    <path
+                                        d="M22.5 12l-2.1-2.4.3-3.1-3.1-.7-1.6-2.7L12 4.2 8 3.1 6.4 5.8l-3.1.7.3 3.1L1.5 12l2.1 2.4-.3 3.1 3.1.7 1.6 2.7L12 19.8l4 1.1 1.6-2.7 3.1-.7-.3-3.1L22.5 12z" />
+                                    <path d="M10.6 14.6l-2.2-2.2 1.1-1.1 1.1 1.1 3.8-3.8 1.1 1.1-4.9 4.9z"
+                                        fill="white" />
+                                </svg>
+
+                                <span class="text-gray-400 px-1">@FT · 15h</span>
+                            </div>
+
+                            <div>Same sport. Very different money games.
+                                <div class="mt-4"></div>
+                                One built a billion-dollar brand empire.
+                                <div class="mt-0"></div>
+                                The other turned legacy, loyalty, and longevity into massive wealth.
+                                <div class="mt-4"></div>
+                                From net worth to endorsements to total earnings in 2025 — this isn’t about who’s
+                                better, it’s about how icons compound success
+                                <div class="text-[#1d9bf0] px-0 cursor-pointer">
+                                    Show More
+                                </div>
+                            </div>
+                            <div class="postimg m-4 ml-0 mt-2.5 mr-36">
+                                <img alt="" draggable="true"
+                                    src="https://pbs.twimg.com/media/G8wEjxkbIAEn_05?format=jpg&name=small"
+                                    class="rounded-2xl">
+                            </div>
+                            <div class="icons flex m-3 justify-between ">
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                            chat_bubble
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-green-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-green-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-green-600">
+                                            repeat
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-red-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-red-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-red-600">
+                                            favorite
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div
+                                    class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                    <div
+                                        class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                        <span
+                                            class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                            bar_chart
+                                        </span>
+                                    </div>
+                                    <span class="text-sm cursor-pointer">
+                                        1k
+                                    </span>
+                                </div>
+                                <div class="flex">
+                                    <div
+                                        class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                        <div
+                                            class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                            <span
+                                                class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                                bookmark
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div
+                                        class="flex items-center gap-1 text-gray-400 hover:text-blue-400 group cursor-pointer">
+                                        <div
+                                            class="threedot w-9 h-9 flex items-center justify-center rounded-full transition-colors duration-200 group-hover:bg-blue-950">
+                                            <span
+                                                class="material-symbols-outlined text-[20px] leading-none transition-colors duration-200 group-hover:text-blue-600">
+                                                upload
+                                            </span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="h-[1px] w-full bg-gray-700 "></div>
+            </div>
+        </div>
+        <div class="third w-full hidden md:block">
+
+            <div class="search m-3 sticky top-4 z-10">
+                <div class="relative w-1/2">
+                    <svg class="absolute left-4 top-1/2 -translate-y-1/2 text-gray-700 w-5 h-5"
+                        xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z" />
+                    </svg>
+
+                    <input type="text" placeholder="Search" class="w-full rounded-full bg-black text-white px-12 py-2
+                       border border-gray-600
+                       focus:border-blue-400 border-solid
+                       focus:outline-none">
+                </div>
+            </div>
+
+            <div class="m-3 bg-black border border-gray-700 w-1/2 py-5 rounded-xl space-y-3">
+                <h1 class="text-xl font-bold px-3">Subscribe to Premium</h1>
+                <p class="px-3">
+                    Subscribe to unlock new features and if eligible, receive a share of revenue.
+                </p>
+                <div class="px-3">
+                    <button class="bg-blue-400 text-white text-sm rounded-full py-1 px-3 font-bold">
+                        Subscribe
+                    </button>
+                </div>
+            </div>
+
+            <div class="whats m-3 bg-black border border-gray-700 w-1/2 py-5 rounded-xl space-y-3 sticky -inset-[10vh]">
+                <h1 class="text-xl font-bold px-3">What's Happening</h1>
+
+                <div class="item p-3 hover:bg-gray-800 cursor-pointer mt-0 pt-0">
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm text-gray-200">Trending in India</div>
+
+                        <div class="w-9 h-9 flex items-center justify-center rounded-full
+                           text-gray-400 hover:bg-blue-950 hover:text-blue-600
+                           transition-colors duration-200">
+                            <span class="material-symbols-outlined text-[20px] leading-none">
+                                more_horiz
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="font-bold">#Orry</div>
+                    <div class="text-sm text-gray-200">40.2k Posts</div>
+                </div>
+                <div class="item p-3 hover:bg-gray-800 cursor-pointer mt-0 pt-0">
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm text-gray-200">Trending in India</div>
+
+                        <div class="w-9 h-9 flex items-center justify-center rounded-full
+                           text-gray-400 hover:bg-blue-950 hover:text-blue-600
+                           transition-colors duration-200">
+                            <span class="material-symbols-outlined text-[20px] leading-none">
+                                more_horiz
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="font-bold">#Orry</div>
+                    <div class="text-sm text-gray-200">40.2k Posts</div>
+                </div>
+                <div class="item p-3 hover:bg-gray-800 cursor-pointer mt-0 pt-0">
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm text-gray-200">Trending in India</div>
+
+                        <div class="w-9 h-9 flex items-center justify-center rounded-full
+                           text-gray-400 hover:bg-blue-950 hover:text-blue-600
+                           transition-colors duration-200">
+                            <span class="material-symbols-outlined text-[20px] leading-none">
+                                more_horiz
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="font-bold">#Orry</div>
+                    <div class="text-sm text-gray-200">40.2k Posts</div>
+                </div>
+                <div class="item p-3 hover:bg-gray-800 cursor-pointer mt-0 pt-0">
+                    <div class="flex justify-between items-center">
+                        <div class="text-sm text-gray-200">Trending in India</div>
+
+                        <div class="w-9 h-9 flex items-center justify-center rounded-full
+                           text-gray-400 hover:bg-blue-950 hover:text-blue-600
+                           transition-colors duration-200">
+                            <span class="material-symbols-outlined text-[20px] leading-none">
+                                more_horiz
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="font-bold">#Orry</div>
+                    <div class="text-sm text-gray-200">40.2k Posts</div>
+                </div>
+                <div class="text-[#1d9bf0] px-3 cursor-pointer">
+                    Show More
+                </div>
+            </div>
+
+            <div class="who m-3 bg-black border border-gray-700 w-1/2 py-5 rounded-xl space-y-3 sticky top-[49vh]">
+                <h1 class="text-xl font-bold px-3">Who To Follow</h1>
+                <div>
+
+                    <div class="px-3 space-y-1">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="img m-2 ">
+                                    <img class="rounded-full h-12 w-12"
+                                        src="https://pbs.twimg.com/profile_images/2002148157392879616/IpfijBH6_bigger.jpg"
+                                        alt="">
+                                </div>
+                                <div class="pcontaint text-base">
+                                    <div class="flex items-center gap-1">
+                                        <span class="font-bold hover:cursor-pointer text-white">
+                                            LgDev
+                                        </span>
+
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                            class="w-5 h-5 fill-[#1d9bf0]">
+                                            <path
+                                                d="M22.5 12l-2.1-2.4.3-3.1-3.1-.7-1.6-2.7L12 4.2 8 3.1 6.4 5.8l-3.1.7.3 3.1L1.5 12l2.1 2.4-.3 3.1 3.1.7 1.6 2.7L12 19.8l4 1.1 1.6-2.7 3.1-.7-.3-3.1L22.5 12z" />
+                                            <path d="M10.6 14.6l-2.2-2.2 1.1-1.1 1.1 1.1 3.8-3.8 1.1 1.1-4.9 4.9z"
+                                                fill="white" />
+                                        </svg>
+
+                                    </div>
+                                    <span class="text-gray-400">@LgDev10</span>
+                                </div>
+                            </div>
+                            <button class="bg-white text-black text-sm rounded-full py-1 px-3 font-semibold"
+                                fdprocessedid="61b339">
+                                Follow
+                            </button>
+                        </div>
+                    </div>
+                    <div class="px-3 space-y-1">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="img m-2 ">
+                                    <img class="rounded-full h-12 w-12"
+                                        src="https://pbs.twimg.com/profile_images/2002148157392879616/IpfijBH6_bigger.jpg"
+                                        alt="">
+                                </div>
+                                <div class="pcontaint text-base">
+                                    <div class="flex items-center gap-1">
+                                        <span class="font-bold hover:cursor-pointer text-white">
+                                            LgDev
+                                        </span>
+
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                            class="w-5 h-5 fill-[#1d9bf0]">
+                                            <path
+                                                d="M22.5 12l-2.1-2.4.3-3.1-3.1-.7-1.6-2.7L12 4.2 8 3.1 6.4 5.8l-3.1.7.3 3.1L1.5 12l2.1 2.4-.3 3.1 3.1.7 1.6 2.7L12 19.8l4 1.1 1.6-2.7 3.1-.7-.3-3.1L22.5 12z" />
+                                            <path d="M10.6 14.6l-2.2-2.2 1.1-1.1 1.1 1.1 3.8-3.8 1.1 1.1-4.9 4.9z"
+                                                fill="white" />
+                                        </svg>
+
+                                    </div>
+                                    <span class="text-gray-400">@LgDev10</span>
+                                </div>
+                            </div>
+                            <button class="bg-white text-black text-sm rounded-full py-1 px-3 font-semibold"
+                                fdprocessedid="61b339">
+                                Follow
+                            </button>
+                        </div>
+                    </div>
+                    <div class="px-3 space-y-1">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <div class="img m-2 ">
+                                    <img class="rounded-full h-12 w-12"
+                                        src="https://pbs.twimg.com/profile_images/2002148157392879616/IpfijBH6_bigger.jpg"
+                                        alt="">
+                                </div>
+                                <div class="pcontaint text-base">
+                                    <div class="flex items-center gap-1">
+                                        <span class="font-bold hover:cursor-pointer text-white">
+                                            LgDev
+                                        </span>
+
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+                                            class="w-5 h-5 fill-[#1d9bf0]">
+                                            <path
+                                                d="M22.5 12l-2.1-2.4.3-3.1-3.1-.7-1.6-2.7L12 4.2 8 3.1 6.4 5.8l-3.1.7.3 3.1L1.5 12l2.1 2.4-.3 3.1 3.1.7 1.6 2.7L12 19.8l4 1.1 1.6-2.7 3.1-.7-.3-3.1L22.5 12z" />
+                                            <path d="M10.6 14.6l-2.2-2.2 1.1-1.1 1.1 1.1 3.8-3.8 1.1 1.1-4.9 4.9z"
+                                                fill="white" />
+                                        </svg>
+
+                                    </div>
+                                    <span class="text-gray-400">@LgDev10</span>
+                                </div>
+                            </div>
+                            <button class="bg-white text-black text-sm rounded-full py-1 px-3 font-semibold"
+                                fdprocessedid="61b339">
+                                Follow
+                            </button>
+                        </div>
+                    </div>
+                    <div class="text-[#1d9bf0] px-5 cursor-pointer">
+                        Show More
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    </div>
+</body>
+
+</html>
